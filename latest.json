@@ -1,13 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "1.3.1",
-  "changelog": "修复 Antigravity 2.36 读不到额度：改用它自己写的本地发现文件连接；「重试」会显示检查中，失败时写明是没在运行还是读不到以及原因",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.1-28/GrokGlass-1.3.1-28.dmg",
-  "sha256": "e17bf5deb0b3dfbe50e592dfcdda22cca7f54e64969a9e122ec8ac4a3cb7136c",
-  "commit": "52a6930",
-  "published_at": "2026-11-28T15:32:47+00:00",
-  "version": "1.3.1",
-  "build": 28,
-  "notes": "修复 Antigravity 2.36 读不到额度：改用它自己写的本地发现文件连接；「重试」会显示检查中，失败时写明是没在运行还是读不到以及原因",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.1-28.dmg"
+  "versionCode": 29,
+  "versionName": "1.3.2",
+  "changelog": "收紧菜单栏图标默认间距，设置里可调整内边距和外边距",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.2-29/GrokGlass-1.3.2-29.dmg",
+  "sha256": "c5f190d62a637bffbcabc9e4187c6d2f87431ac29876c7ce71d2e9173453301b",
+  "commit": "7980aff",
+  "published_at": "2026-11-28T15:53:50+00:00",
+  "version": "1.3.2",
+  "build": 29,
+  "notes": "收紧菜单栏图标默认间距，设置里可调整内边距和外边距",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.2-29.dmg"
 }
