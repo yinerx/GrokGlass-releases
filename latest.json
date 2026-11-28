@@ -1,13 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "1.3.2",
-  "changelog": "收紧菜单栏图标默认间距，设置里可调整内边距和外边距",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.2-29/GrokGlass-1.3.2-29.dmg",
-  "sha256": "c5f190d62a637bffbcabc9e4187c6d2f87431ac29876c7ce71d2e9173453301b",
-  "commit": "7980aff",
-  "published_at": "2026-11-28T15:53:50+00:00",
-  "version": "1.3.2",
-  "build": 29,
-  "notes": "收紧菜单栏图标默认间距，设置里可调整内边距和外边距",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.2-29.dmg"
+  "versionCode": 30,
+  "versionName": "1.3.3",
+  "changelog": "回滚 v1.3.2 的菜单栏间距改动，恢复到 v1.3.1 的样子",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.3-30/GrokGlass-1.3.3-30.dmg",
+  "sha256": "41b9cfc59cf1986d58e22a4bfde8bea3b812c028b6a436dc64eb02a3317ead9c",
+  "commit": "d85b13d",
+  "published_at": "2026-11-28T16:02:13+00:00",
+  "version": "1.3.3",
+  "build": 30,
+  "notes": "回滚 v1.3.2 的菜单栏间距改动，恢复到 v1.3.1 的样子",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.3-30.dmg"
 }
