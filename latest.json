@@ -1,13 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "1.3.0",
-  "changelog": "新增 Antigravity 额度监控（Gemini 与 Claude/GPT 模型的 5 小时和每周额度），设置里新增「打开时立即刷新」开关（默认关闭）；Gemini 应用 5 小时和每周额度继续保留",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.0-27/GrokGlass-1.3.0-27.dmg",
-  "sha256": "bba6d59dc1107df0b5a2dbb1aef136f75ab937d74d49792a2353259fc469dce9",
-  "commit": "9c3af95",
-  "published_at": "2026-11-28T14:41:33+00:00",
-  "version": "1.3.0",
-  "build": 27,
-  "notes": "新增 Antigravity 额度监控（Gemini 与 Claude/GPT 模型的 5 小时和每周额度），设置里新增「打开时立即刷新」开关（默认关闭）；Gemini 应用 5 小时和每周额度继续保留",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.0-27.dmg"
+  "versionCode": 28,
+  "versionName": "1.3.1",
+  "changelog": "修复 Antigravity 2.36 读不到额度：改用它自己写的本地发现文件连接；「重试」会显示检查中，失败时写明是没在运行还是读不到以及原因",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.1-28/GrokGlass-1.3.1-28.dmg",
+  "sha256": "e17bf5deb0b3dfbe50e592dfcdda22cca7f54e64969a9e122ec8ac4a3cb7136c",
+  "commit": "52a6930",
+  "published_at": "2026-11-28T15:32:47+00:00",
+  "version": "1.3.1",
+  "build": 28,
+  "notes": "修复 Antigravity 2.36 读不到额度：改用它自己写的本地发现文件连接；「重试」会显示检查中，失败时写明是没在运行还是读不到以及原因",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.1-28.dmg"
 }
