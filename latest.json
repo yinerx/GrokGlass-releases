@@ -1,13 +1,13 @@
 {
-  "versionCode": 30,
+  "versionCode": 31,
   "versionName": "1.3.3",
-  "changelog": "回滚 v1.3.2 的菜单栏间距改动，恢复到 v1.3.1 的样子",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.3-30/GrokGlass-1.3.3-30.dmg",
-  "sha256": "41b9cfc59cf1986d58e22a4bfde8bea3b812c028b6a436dc64eb02a3317ead9c",
-  "commit": "d85b13d",
-  "published_at": "2026-11-28T16:02:13+00:00",
+  "changelog": "面板加上 Grok / Gemini / Antigravity 服务切换视图，修正提示条一律显示对勾（未改业务逻辑）",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.3.3-31/GrokGlass-1.3.3-31.dmg",
+  "sha256": "8e54b151be44587bea93e9f69e102ef4f775fc354b359ff7fc401c79805cd6cc",
+  "commit": "67e7c56",
+  "published_at": "2026-11-28T16:45:00+00:00",
   "version": "1.3.3",
-  "build": 30,
-  "notes": "回滚 v1.3.2 的菜单栏间距改动，恢复到 v1.3.1 的样子",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.3-30.dmg"
+  "build": 31,
+  "notes": "面板加上 Grok / Gemini / Antigravity 服务切换视图，修正提示条一律显示对勾（未改业务逻辑）",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.3.3-31.dmg"
 }
