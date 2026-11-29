@@ -1,13 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "1.4.0",
-  "changelog": "界面全面改版：统一玻璃质感与浅深色配色，重绘表盘、用量图表、菜单栏圆环，打磨 Gemini 与 Antigravity 卡片",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.0-36/GrokGlass-1.4.0-36.dmg",
-  "sha256": "2242eb31013c2a83bbe658c4c0524bba746629b9e80245ecd5cb04e677bf910a",
-  "commit": "e64039c",
-  "published_at": "2026-11-28T18:51:23+00:00",
-  "version": "1.4.0",
-  "build": 36,
-  "notes": "界面全面改版：统一玻璃质感与浅深色配色，重绘表盘、用量图表、菜单栏圆环，打磨 Gemini 与 Antigravity 卡片",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.0-36.dmg"
+  "versionCode": 37,
+  "versionName": "1.4.1",
+  "changelog": "修复 Gemini 用量可能显示为 0：更新已过期的 UsagePageQuery 签名，使其与当前官方用量页一致；不足 1% 的用量不再四舍五入成 0%",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.1-37/GrokGlass-1.4.1-37.dmg",
+  "sha256": "2e38c51eaf7effd85ee6c6f13bcaf4d880e01dbc510cd5cd75ec1d2e59de717c",
+  "commit": "a2e0192",
+  "published_at": "2026-11-29T08:04:17+00:00",
+  "version": "1.4.1",
+  "build": 37,
+  "notes": "修复 Gemini 用量可能显示为 0：更新已过期的 UsagePageQuery 签名，使其与当前官方用量页一致；不足 1% 的用量不再四舍五入成 0%",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.1-37.dmg"
 }
