@@ -1,13 +1,13 @@
 {
-  "versionCode": 38,
-  "versionName": "1.4.2",
-  "changelog": "更换应用图标为黄油精修 squircle，并发布 1.4.2",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.2-38/GrokGlass-1.4.2-38.dmg",
-  "sha256": "1a19bcb76230075eef150f1ecb585a4b0a95483156841bc9f1aba73219ffb0f5",
-  "commit": "e0a106b",
-  "published_at": "2026-11-30T06:06:51+00:00",
-  "version": "1.4.2",
-  "build": 38,
-  "notes": "更换应用图标为黄油精修 squircle，并发布 1.4.2",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.2-38.dmg"
+  "versionCode": 39,
+  "versionName": "1.4.3",
+  "changelog": "状态栏改为显示所选服务的图标和用量，并发布 1.4.3",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.3-39/GrokGlass-1.4.3-39.dmg",
+  "sha256": "8c2e8c5bd1dd21749f3de32e87f6eae222d839da12562f3590ddc5c7c2015aad",
+  "commit": "bee6db4",
+  "published_at": "2026-11-30T10:05:58+00:00",
+  "version": "1.4.3",
+  "build": 39,
+  "notes": "状态栏改为显示所选服务的图标和用量，并发布 1.4.3",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.3-39.dmg"
 }
