@@ -1,13 +1,13 @@
 {
-  "versionCode": 40,
-  "versionName": "1.4.4",
-  "changelog": "状态栏百分比默认改为无颜色，并发布 1.4.4",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.4-40/GrokGlass-1.4.4-40.dmg",
-  "sha256": "5ba94d2cdb9437fe6b77942f63d9efff093849950cf6757c068930d00613fe0d",
-  "commit": "c0fb386",
-  "published_at": "2026-11-30T10:15:11+00:00",
-  "version": "1.4.4",
-  "build": 40,
-  "notes": "状态栏百分比默认改为无颜色，并发布 1.4.4",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.4-40.dmg"
+  "versionCode": 41,
+  "versionName": "1.5.0",
+  "changelog": "按液态玻璃建议改分层 App 图标、一层外壳玻璃和菜单栏 Gemini 模板，并发布 1.5.0",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.0-41/GrokGlass-1.5.0-41.dmg",
+  "sha256": "bf5049925765e30a5734597f475a515c076f9ac0b6f97cb76126259e7e7dc52d",
+  "commit": "b6721f3",
+  "published_at": "2026-11-30T19:39:37+00:00",
+  "version": "1.5.0",
+  "build": 41,
+  "notes": "按液态玻璃建议改分层 App 图标、一层外壳玻璃和菜单栏 Gemini 模板，并发布 1.5.0",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.0-41.dmg"
 }
