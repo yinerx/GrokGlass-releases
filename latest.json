@@ -1,13 +1,13 @@
 {
-  "versionCode": 41,
-  "versionName": "1.5.0",
-  "changelog": "按液态玻璃建议改分层 App 图标、一层外壳玻璃和菜单栏 Gemini 模板，并发布 1.5.0",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.0-41/GrokGlass-1.5.0-41.dmg",
-  "sha256": "bf5049925765e30a5734597f475a515c076f9ac0b6f97cb76126259e7e7dc52d",
-  "commit": "b6721f3",
-  "published_at": "2026-11-30T19:39:37+00:00",
-  "version": "1.5.0",
-  "build": 41,
-  "notes": "按液态玻璃建议改分层 App 图标、一层外壳玻璃和菜单栏 Gemini 模板，并发布 1.5.0",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.0-41.dmg"
+  "versionCode": 42,
+  "versionName": "1.5.1",
+  "changelog": "按方案 A 把设置页改成标准分组表单，并发布 1.5.1",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.1-42/GrokGlass-1.5.1-42.dmg",
+  "sha256": "e08248765fda20097cab0e0f9fdbd72e4a22b25f6a4ab1d809f3566c053c4587",
+  "commit": "4719763",
+  "published_at": "2026-11-30T20:02:24+00:00",
+  "version": "1.5.1",
+  "build": 42,
+  "notes": "按方案 A 把设置页改成标准分组表单，并发布 1.5.1",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.1-42.dmg"
 }
