@@ -1,13 +1,13 @@
 {
-  "versionCode": 39,
-  "versionName": "1.4.3",
-  "changelog": "状态栏改为显示所选服务的图标和用量，并发布 1.4.3",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.3-39/GrokGlass-1.4.3-39.dmg",
-  "sha256": "8c2e8c5bd1dd21749f3de32e87f6eae222d839da12562f3590ddc5c7c2015aad",
-  "commit": "bee6db4",
-  "published_at": "2026-11-30T10:05:58+00:00",
-  "version": "1.4.3",
-  "build": 39,
-  "notes": "状态栏改为显示所选服务的图标和用量，并发布 1.4.3",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.3-39.dmg"
+  "versionCode": 40,
+  "versionName": "1.4.4",
+  "changelog": "状态栏百分比默认改为无颜色，并发布 1.4.4",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.4.4-40/GrokGlass-1.4.4-40.dmg",
+  "sha256": "5ba94d2cdb9437fe6b77942f63d9efff093849950cf6757c068930d00613fe0d",
+  "commit": "c0fb386",
+  "published_at": "2026-11-30T10:15:11+00:00",
+  "version": "1.4.4",
+  "build": 40,
+  "notes": "状态栏百分比默认改为无颜色，并发布 1.4.4",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.4.4-40.dmg"
 }
