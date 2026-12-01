@@ -1,13 +1,13 @@
 {
-  "versionCode": 52,
-  "versionName": "1.5.9",
-  "changelog": "去掉不透明度脚注和滑杆刻度，并发布 1.5.9",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.9-52/GrokGlass-1.5.9-52.dmg",
-  "sha256": "bffe6e64ac346249b4af97e0e8855ffe447c9772af8bae269c105730f99718bd",
-  "commit": "ae9cec0",
-  "published_at": "2026-12-01T06:07:28+00:00",
-  "version": "1.5.9",
-  "build": 52,
-  "notes": "去掉不透明度脚注和滑杆刻度，并发布 1.5.9",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.9-52.dmg"
+  "versionCode": 53,
+  "versionName": "1.5.10",
+  "changelog": "让不透明度滑杆与设置行左右对齐，并发布 1.5.10",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.10-53/GrokGlass-1.5.10-53.dmg",
+  "sha256": "8a3f8e4ca4cb1e736855b4962def76d5b858e5725a9ccfcac5ba173c5fb1a494",
+  "commit": "0e26ee9",
+  "published_at": "2026-12-01T07:40:18+00:00",
+  "version": "1.5.10",
+  "build": 53,
+  "notes": "让不透明度滑杆与设置行左右对齐，并发布 1.5.10",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.10-53.dmg"
 }
