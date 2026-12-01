@@ -1,13 +1,13 @@
 {
-  "versionCode": 44,
-  "versionName": "1.5.2",
-  "changelog": "设置页统一底色并保留浅色分区卡，新增外观切换，发布 1.5.2",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.2-44/GrokGlass-1.5.2-44.dmg",
-  "sha256": "d83373a338c10375741060d6fc3aaf33a6262ec4819d5bd28b4b6098f8b60c80",
-  "commit": "e8f575a",
-  "published_at": "2026-12-01T03:40:26+00:00",
-  "version": "1.5.2",
-  "build": 44,
-  "notes": "设置页统一底色并保留浅色分区卡，新增外观切换，发布 1.5.2",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.2-44.dmg"
+  "versionCode": 45,
+  "versionName": "1.5.3",
+  "changelog": "把工具栏按钮改成固定圆形，设置里的文字按钮和下拉去掉大底，发布 1.5.3",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.3-45/GrokGlass-1.5.3-45.dmg",
+  "sha256": "35a6ad574328aecb409e1272769047cdeae59b90fd1f5a27acf5b24403070e2d",
+  "commit": "ac85341",
+  "published_at": "2026-12-01T03:57:06+00:00",
+  "version": "1.5.3",
+  "build": 45,
+  "notes": "把工具栏按钮改成固定圆形，设置里的文字按钮和下拉去掉大底，发布 1.5.3",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.3-45.dmg"
 }
