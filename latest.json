@@ -1,13 +1,13 @@
 {
-  "versionCode": 47,
-  "versionName": "1.5.5",
-  "changelog": "修复设置页弹出菜单点不开的问题，并发布 1.5.5",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.5-47/GrokGlass-1.5.5-47.dmg",
-  "sha256": "3ac9fc2807508acc0376c8d0637f95742d2ec04268a10a3e0b49ca7535a08216",
-  "commit": "bac268f",
-  "published_at": "2026-12-01T04:13:21+00:00",
-  "version": "1.5.5",
-  "build": 47,
-  "notes": "修复设置页弹出菜单点不开的问题，并发布 1.5.5",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.5-47.dmg"
+  "versionCode": 49,
+  "versionName": "1.5.6",
+  "changelog": "去掉 SettingsPopupNSView 上无效的 sizeThatFits 重写",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.6-49/GrokGlass-1.5.6-49.dmg",
+  "sha256": "815d3475dac7c9545d4da0b081ef051f878e3d9f204cce27899eff346b062ad4",
+  "commit": "8085125",
+  "published_at": "2026-12-01T04:45:13+00:00",
+  "version": "1.5.6",
+  "build": 49,
+  "notes": "去掉 SettingsPopupNSView 上无效的 sizeThatFits 重写",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.6-49.dmg"
 }
