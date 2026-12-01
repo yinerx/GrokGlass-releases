@@ -1,13 +1,13 @@
 {
-  "versionCode": 65,
-  "versionName": "1.5.19",
-  "changelog": "三个服务的主表盘改成卡片，环下显示套餐名和重置时间胶囊",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.19-65/GrokGlass-1.5.19-65.dmg",
-  "sha256": "6b9e3bbe6b6552a5b908df0c71712dd38603d31f4e1e197937a079e416c67b96",
-  "commit": "6fdc9f7",
-  "published_at": "2026-12-01T15:46:45+00:00",
-  "version": "1.5.19",
-  "build": 65,
-  "notes": "三个服务的主表盘改成卡片，环下显示套餐名和重置时间胶囊",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.19-65.dmg"
+  "versionCode": 66,
+  "versionName": "1.5.20",
+  "changelog": "表盘卡片把套餐名和重置时间写在同一行，下面加上更新时间",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.20-66/GrokGlass-1.5.20-66.dmg",
+  "sha256": "a3f04ab73a7f595fac65b8c278449350893a7ad679cb34b5b9c6346cd21c4bc0",
+  "commit": "9a60265",
+  "published_at": "2026-12-01T16:05:45+00:00",
+  "version": "1.5.20",
+  "build": 66,
+  "notes": "表盘卡片把套餐名和重置时间写在同一行，下面加上更新时间",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.20-66.dmg"
 }
