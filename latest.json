@@ -1,13 +1,13 @@
 {
-  "versionCode": 57,
-  "versionName": "1.5.13",
-  "changelog": "撤回 Antigravity 用量趋势图",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.13-57/GrokGlass-1.5.13-57.dmg",
-  "sha256": "fa45288c9028e7d5667c69186d1bf8331916d11bcfc3be1cb0214c25c9493ff6",
-  "commit": "c6044be",
-  "published_at": "2026-12-01T08:59:37+00:00",
-  "version": "1.5.13",
-  "build": 57,
-  "notes": "撤回 Antigravity 用量趋势图",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.13-57.dmg"
+  "versionCode": 58,
+  "versionName": "1.5.14",
+  "changelog": "菜单栏可同时显示多家服务，按上下两行展示 5 hour 和 weekly",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.14-58/GrokGlass-1.5.14-58.dmg",
+  "sha256": "af50145a9c5156f21a5730846d31bacb99126d7c177688a951de9ec5e70aa771",
+  "commit": "6500def",
+  "published_at": "2026-12-01T10:38:33+00:00",
+  "version": "1.5.14",
+  "build": 58,
+  "notes": "菜单栏可同时显示多家服务，按上下两行展示 5 hour 和 weekly",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.14-58.dmg"
 }
