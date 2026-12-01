@@ -1,13 +1,13 @@
 {
-  "versionCode": 46,
-  "versionName": "1.5.4",
-  "changelog": "加大设置页「高级」整行点击区域，并发布 1.5.4",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.4-46/GrokGlass-1.5.4-46.dmg",
-  "sha256": "d780401fbb8b4efd4470bc60c1be9ee4f643e9e59a337570f9bac46ff83755ad",
-  "commit": "76bb1ac",
-  "published_at": "2026-12-01T04:05:31+00:00",
-  "version": "1.5.4",
-  "build": 46,
-  "notes": "加大设置页「高级」整行点击区域，并发布 1.5.4",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.4-46.dmg"
+  "versionCode": 47,
+  "versionName": "1.5.5",
+  "changelog": "修复设置页弹出菜单点不开的问题，并发布 1.5.5",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.5-47/GrokGlass-1.5.5-47.dmg",
+  "sha256": "3ac9fc2807508acc0376c8d0637f95742d2ec04268a10a3e0b49ca7535a08216",
+  "commit": "bac268f",
+  "published_at": "2026-12-01T04:13:21+00:00",
+  "version": "1.5.5",
+  "build": 47,
+  "notes": "修复设置页弹出菜单点不开的问题，并发布 1.5.5",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.5-47.dmg"
 }
