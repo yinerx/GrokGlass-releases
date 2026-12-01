@@ -1,13 +1,13 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "versionName": "1.5.2",
-  "changelog": "去掉设置页 Form 的直角底板，让分组落在圆角玻璃上，并发布 1.5.2",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.2-43/GrokGlass-1.5.2-43.dmg",
-  "sha256": "a1deb2d92507629f70d3f202b321aa89d59aeabd0fecb3315703b9444c1965f2",
-  "commit": "a5680e8",
-  "published_at": "2026-12-01T03:10:35+00:00",
+  "changelog": "设置页统一底色并保留浅色分区卡，新增外观切换，发布 1.5.2",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.2-44/GrokGlass-1.5.2-44.dmg",
+  "sha256": "d83373a338c10375741060d6fc3aaf33a6262ec4819d5bd28b4b6098f8b60c80",
+  "commit": "e8f575a",
+  "published_at": "2026-12-01T03:40:26+00:00",
   "version": "1.5.2",
-  "build": 43,
-  "notes": "去掉设置页 Form 的直角底板，让分组落在圆角玻璃上，并发布 1.5.2",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.2-43.dmg"
+  "build": 44,
+  "notes": "设置页统一底色并保留浅色分区卡，新增外观切换，发布 1.5.2",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.2-44.dmg"
 }
