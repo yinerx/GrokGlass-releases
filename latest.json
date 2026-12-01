@@ -1,13 +1,13 @@
 {
-  "versionCode": 42,
-  "versionName": "1.5.1",
-  "changelog": "按方案 A 把设置页改成标准分组表单，并发布 1.5.1",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.1-42/GrokGlass-1.5.1-42.dmg",
-  "sha256": "e08248765fda20097cab0e0f9fdbd72e4a22b25f6a4ab1d809f3566c053c4587",
-  "commit": "4719763",
-  "published_at": "2026-11-30T20:02:24+00:00",
-  "version": "1.5.1",
-  "build": 42,
-  "notes": "按方案 A 把设置页改成标准分组表单，并发布 1.5.1",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.1-42.dmg"
+  "versionCode": 43,
+  "versionName": "1.5.2",
+  "changelog": "去掉设置页 Form 的直角底板，让分组落在圆角玻璃上，并发布 1.5.2",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.2-43/GrokGlass-1.5.2-43.dmg",
+  "sha256": "a1deb2d92507629f70d3f202b321aa89d59aeabd0fecb3315703b9444c1965f2",
+  "commit": "a5680e8",
+  "published_at": "2026-12-01T03:10:35+00:00",
+  "version": "1.5.2",
+  "build": 43,
+  "notes": "去掉设置页 Form 的直角底板，让分组落在圆角玻璃上，并发布 1.5.2",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.2-43.dmg"
 }
