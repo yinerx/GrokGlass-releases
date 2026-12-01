@@ -1,13 +1,13 @@
 {
-  "versionCode": 64,
+  "versionCode": 65,
   "versionName": "1.5.19",
-  "changelog": "面板把重置时间改成今天、明天或月日的具体钟点",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.19-64/GrokGlass-1.5.19-64.dmg",
-  "sha256": "d21b3e205563e5482382ca0c6ba16afe55bbeb054e4bf57306158192fc91ba2f",
-  "commit": "b5b86d9",
-  "published_at": "2026-12-01T15:33:55+00:00",
+  "changelog": "三个服务的主表盘改成卡片，环下显示套餐名和重置时间胶囊",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.19-65/GrokGlass-1.5.19-65.dmg",
+  "sha256": "6b9e3bbe6b6552a5b908df0c71712dd38603d31f4e1e197937a079e416c67b96",
+  "commit": "6fdc9f7",
+  "published_at": "2026-12-01T15:46:45+00:00",
   "version": "1.5.19",
-  "build": 64,
-  "notes": "面板把重置时间改成今天、明天或月日的具体钟点",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.19-64.dmg"
+  "build": 65,
+  "notes": "三个服务的主表盘改成卡片，环下显示套餐名和重置时间胶囊",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.19-65.dmg"
 }
