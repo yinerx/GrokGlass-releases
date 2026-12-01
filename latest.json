@@ -1,13 +1,13 @@
 {
-  "versionCode": 63,
+  "versionCode": 64,
   "versionName": "1.5.19",
-  "changelog": "修复设置里菜单栏勾选在全关后无法再勾上的问题",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.19-63/GrokGlass-1.5.19-63.dmg",
-  "sha256": "e1725716bd45ad1e691a73d6df1fdc76040c8407ea19b6564141fc3f41a0cc70",
-  "commit": "1d097a2",
-  "published_at": "2026-12-01T15:28:12+00:00",
+  "changelog": "面板把重置时间改成今天、明天或月日的具体钟点",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.19-64/GrokGlass-1.5.19-64.dmg",
+  "sha256": "d21b3e205563e5482382ca0c6ba16afe55bbeb054e4bf57306158192fc91ba2f",
+  "commit": "b5b86d9",
+  "published_at": "2026-12-01T15:33:55+00:00",
   "version": "1.5.19",
-  "build": 63,
-  "notes": "修复设置里菜单栏勾选在全关后无法再勾上的问题",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.19-63.dmg"
+  "build": 64,
+  "notes": "面板把重置时间改成今天、明天或月日的具体钟点",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.19-64.dmg"
 }
