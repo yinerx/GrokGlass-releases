@@ -1,13 +1,13 @@
 {
-  "versionCode": 59,
-  "versionName": "1.5.15",
-  "changelog": "菜单栏标签改用和数字相同的主色，数字改为更小的 semibold",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.15-59/GrokGlass-1.5.15-59.dmg",
-  "sha256": "07ba332272834aaa13c00a5d4d18e68690d53f384acc5e14b33ecd08b478851e",
-  "commit": "deabb9b",
-  "published_at": "2026-12-01T12:47:05+00:00",
-  "version": "1.5.15",
-  "build": 59,
-  "notes": "菜单栏标签改用和数字相同的主色，数字改为更小的 semibold",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.15-59.dmg"
+  "versionCode": 60,
+  "versionName": "1.5.16",
+  "changelog": "设置里每家一行，用「选项…」打开 Logo、5 hour、weekly 开关",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.16-60/GrokGlass-1.5.16-60.dmg",
+  "sha256": "f1eb7d0e567ac00796f415a2cb853f1bf15d7d4fc59a6598211050fb4937085a",
+  "commit": "e3ce4c4",
+  "published_at": "2026-12-01T13:31:35+00:00",
+  "version": "1.5.16",
+  "build": 60,
+  "notes": "设置里每家一行，用「选项…」打开 Logo、5 hour、weekly 开关",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.16-60.dmg"
 }
