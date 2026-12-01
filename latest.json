@@ -1,13 +1,13 @@
 {
-  "versionCode": 67,
-  "versionName": "1.5.21",
-  "changelog": "Antigravity 和 Gemini 的用量区改成矩阵热力格",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.21-67/GrokGlass-1.5.21-67.dmg",
-  "sha256": "d48080f8d0dda2aef69e8d5c2b537abf82afa4a45b33d8d96b03a24be07fa518",
-  "commit": "0842b8e",
-  "published_at": "2026-12-01T17:12:43+00:00",
-  "version": "1.5.21",
-  "build": 67,
-  "notes": "Antigravity 和 Gemini 的用量区改成矩阵热力格",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.21-67.dmg"
+  "versionCode": 68,
+  "versionName": "1.5.22",
+  "changelog": "Grok 各产品用量改成矩阵热力格，并修复菜单栏分段点击总是打开上一次的服务页",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.22-68/GrokGlass-1.5.22-68.dmg",
+  "sha256": "5edc9a1c0323423baef57f7928e4c91e22f3c5f3a2069525b9748be5383a5e0f",
+  "commit": "0a766a7",
+  "published_at": "2026-12-01T18:51:04+00:00",
+  "version": "1.5.22",
+  "build": 68,
+  "notes": "Grok 各产品用量改成矩阵热力格，并修复菜单栏分段点击总是打开上一次的服务页",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.22-68.dmg"
 }
