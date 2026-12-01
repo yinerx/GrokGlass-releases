@@ -1,13 +1,13 @@
 {
-  "versionCode": 45,
-  "versionName": "1.5.3",
-  "changelog": "把工具栏按钮改成固定圆形，设置里的文字按钮和下拉去掉大底，发布 1.5.3",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.3-45/GrokGlass-1.5.3-45.dmg",
-  "sha256": "35a6ad574328aecb409e1272769047cdeae59b90fd1f5a27acf5b24403070e2d",
-  "commit": "ac85341",
-  "published_at": "2026-12-01T03:57:06+00:00",
-  "version": "1.5.3",
-  "build": 45,
-  "notes": "把工具栏按钮改成固定圆形，设置里的文字按钮和下拉去掉大底，发布 1.5.3",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.3-45.dmg"
+  "versionCode": 46,
+  "versionName": "1.5.4",
+  "changelog": "加大设置页「高级」整行点击区域，并发布 1.5.4",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.4-46/GrokGlass-1.5.4-46.dmg",
+  "sha256": "d780401fbb8b4efd4470bc60c1be9ee4f643e9e59a337570f9bac46ff83755ad",
+  "commit": "76bb1ac",
+  "published_at": "2026-12-01T04:05:31+00:00",
+  "version": "1.5.4",
+  "build": 46,
+  "notes": "加大设置页「高级」整行点击区域，并发布 1.5.4",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.4-46.dmg"
 }
