@@ -1,13 +1,13 @@
 {
-  "versionCode": 53,
-  "versionName": "1.5.10",
-  "changelog": "让不透明度滑杆与设置行左右对齐，并发布 1.5.10",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.10-53/GrokGlass-1.5.10-53.dmg",
-  "sha256": "8a3f8e4ca4cb1e736855b4962def76d5b858e5725a9ccfcac5ba173c5fb1a494",
-  "commit": "0e26ee9",
-  "published_at": "2026-12-01T07:40:18+00:00",
-  "version": "1.5.10",
-  "build": 53,
-  "notes": "让不透明度滑杆与设置行左右对齐，并发布 1.5.10",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.10-53.dmg"
+  "versionCode": 54,
+  "versionName": "1.5.11",
+  "changelog": "修复设置页下拉箭头过淡看不见的问题，并发布 1.5.11",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.11-54/GrokGlass-1.5.11-54.dmg",
+  "sha256": "411655a6b93a887ed9d93bd00b9e481dc0d42b8927541c527109eb203b7fc53b",
+  "commit": "d2385ee",
+  "published_at": "2026-12-01T07:50:45+00:00",
+  "version": "1.5.11",
+  "build": 54,
+  "notes": "修复设置页下拉箭头过淡看不见的问题，并发布 1.5.11",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.11-54.dmg"
 }
