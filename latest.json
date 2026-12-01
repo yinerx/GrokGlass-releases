@@ -1,13 +1,13 @@
 {
-  "versionCode": 68,
-  "versionName": "1.5.22",
-  "changelog": "Grok 各产品用量改成矩阵热力格，并修复菜单栏分段点击总是打开上一次的服务页",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.22-68/GrokGlass-1.5.22-68.dmg",
-  "sha256": "5edc9a1c0323423baef57f7928e4c91e22f3c5f3a2069525b9748be5383a5e0f",
-  "commit": "0a766a7",
-  "published_at": "2026-12-01T18:51:04+00:00",
-  "version": "1.5.22",
-  "build": 68,
-  "notes": "Grok 各产品用量改成矩阵热力格，并修复菜单栏分段点击总是打开上一次的服务页",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.22-68.dmg"
+  "versionCode": 69,
+  "versionName": "1.5.23",
+  "changelog": "Grok 各产品用量华夫格换成区分更明显的配色",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.23-69/GrokGlass-1.5.23-69.dmg",
+  "sha256": "16a3f48b0ab7eacca42829a01159543a545a57248b199c44eff2a56d3096ad8e",
+  "commit": "d8836ca",
+  "published_at": "2026-12-01T19:23:52+00:00",
+  "version": "1.5.23",
+  "build": 69,
+  "notes": "Grok 各产品用量华夫格换成区分更明显的配色",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.23-69.dmg"
 }
