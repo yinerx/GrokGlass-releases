@@ -1,13 +1,13 @@
 {
-  "versionCode": 49,
-  "versionName": "1.5.6",
-  "changelog": "去掉 SettingsPopupNSView 上无效的 sizeThatFits 重写",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.6-49/GrokGlass-1.5.6-49.dmg",
-  "sha256": "815d3475dac7c9545d4da0b081ef051f878e3d9f204cce27899eff346b062ad4",
-  "commit": "8085125",
-  "published_at": "2026-12-01T04:45:13+00:00",
-  "version": "1.5.6",
-  "build": 49,
-  "notes": "去掉 SettingsPopupNSView 上无效的 sizeThatFits 重写",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.6-49.dmg"
+  "versionCode": 50,
+  "versionName": "1.5.7",
+  "changelog": "修复设置页下拉行标题和值错位分成两行的问题，并发布 1.5.7",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.7-50/GrokGlass-1.5.7-50.dmg",
+  "sha256": "48f00a8e8710c837a5818252b2c21f6fc03076367b296855f8fc8abcac6a013d",
+  "commit": "ba0dc94",
+  "published_at": "2026-12-01T04:51:42+00:00",
+  "version": "1.5.7",
+  "build": 50,
+  "notes": "修复设置页下拉行标题和值错位分成两行的问题，并发布 1.5.7",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.7-50.dmg"
 }
