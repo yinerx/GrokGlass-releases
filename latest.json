@@ -1,13 +1,13 @@
 {
-  "versionCode": 54,
-  "versionName": "1.5.11",
-  "changelog": "修复设置页下拉箭头过淡看不见的问题，并发布 1.5.11",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.11-54/GrokGlass-1.5.11-54.dmg",
-  "sha256": "411655a6b93a887ed9d93bd00b9e481dc0d42b8927541c527109eb203b7fc53b",
-  "commit": "d2385ee",
-  "published_at": "2026-12-01T07:50:45+00:00",
-  "version": "1.5.11",
-  "build": 54,
-  "notes": "修复设置页下拉箭头过淡看不见的问题，并发布 1.5.11",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.11-54.dmg"
+  "versionCode": 56,
+  "versionName": "1.5.12",
+  "changelog": "修复趋势图单元测试未标记 throws 的编译错误",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.12-56/GrokGlass-1.5.12-56.dmg",
+  "sha256": "f0d76fdab37892f2f901ed2d0d5811bd3ed06df8c6ea8a0e237f7c8a21d965b4",
+  "commit": "aa817e6",
+  "published_at": "2026-12-01T08:19:50+00:00",
+  "version": "1.5.12",
+  "build": 56,
+  "notes": "修复趋势图单元测试未标记 throws 的编译错误",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.12-56.dmg"
 }
