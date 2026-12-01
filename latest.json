@@ -1,13 +1,13 @@
 {
-  "versionCode": 66,
-  "versionName": "1.5.20",
-  "changelog": "表盘卡片把套餐名和重置时间写在同一行，下面加上更新时间",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.20-66/GrokGlass-1.5.20-66.dmg",
-  "sha256": "a3f04ab73a7f595fac65b8c278449350893a7ad679cb34b5b9c6346cd21c4bc0",
-  "commit": "9a60265",
-  "published_at": "2026-12-01T16:05:45+00:00",
-  "version": "1.5.20",
-  "build": 66,
-  "notes": "表盘卡片把套餐名和重置时间写在同一行，下面加上更新时间",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.20-66.dmg"
+  "versionCode": 67,
+  "versionName": "1.5.21",
+  "changelog": "Antigravity 和 Gemini 的用量区改成矩阵热力格",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.21-67/GrokGlass-1.5.21-67.dmg",
+  "sha256": "d48080f8d0dda2aef69e8d5c2b537abf82afa4a45b33d8d96b03a24be07fa518",
+  "commit": "0842b8e",
+  "published_at": "2026-12-01T17:12:43+00:00",
+  "version": "1.5.21",
+  "build": 67,
+  "notes": "Antigravity 和 Gemini 的用量区改成矩阵热力格",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.21-67.dmg"
 }
