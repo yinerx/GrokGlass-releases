@@ -1,13 +1,13 @@
 {
-  "versionCode": 61,
-  "versionName": "1.5.17",
-  "changelog": "设置里用原生弹出菜单勾选 Logo、5 hour、weekly，菜单栏标签和数字间距加 1pt",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.17-61/GrokGlass-1.5.17-61.dmg",
-  "sha256": "f172e7af80ec7411acade6565d32971c41feec1d194271ed97dabfa7eeac0ce2",
-  "commit": "7722e3c",
-  "published_at": "2026-12-01T14:02:14+00:00",
-  "version": "1.5.17",
-  "build": 61,
-  "notes": "设置里用原生弹出菜单勾选 Logo、5 hour、weekly，菜单栏标签和数字间距加 1pt",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.17-61.dmg"
+  "versionCode": 62,
+  "versionName": "1.5.18",
+  "changelog": "菜单栏 Antigravity 改用官方单色字形，标签改成全大写",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.18-62/GrokGlass-1.5.18-62.dmg",
+  "sha256": "c68554feb8756fb18109ea5c62f0a10a1d73accd579ba906eb3b1da1ad19c9ab",
+  "commit": "9d4ada5",
+  "published_at": "2026-12-01T15:12:02+00:00",
+  "version": "1.5.18",
+  "build": 62,
+  "notes": "菜单栏 Antigravity 改用官方单色字形，标签改成全大写",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.18-62.dmg"
 }
