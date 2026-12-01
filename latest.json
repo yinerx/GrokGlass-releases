@@ -1,13 +1,13 @@
 {
-  "versionCode": 69,
-  "versionName": "1.5.23",
-  "changelog": "Grok 各产品用量华夫格换成区分更明显的配色",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.23-69/GrokGlass-1.5.23-69.dmg",
-  "sha256": "16a3f48b0ab7eacca42829a01159543a545a57248b199c44eff2a56d3096ad8e",
-  "commit": "d8836ca",
-  "published_at": "2026-12-01T19:23:52+00:00",
-  "version": "1.5.23",
-  "build": 69,
-  "notes": "Grok 各产品用量华夫格换成区分更明显的配色",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.23-69.dmg"
+  "versionCode": 70,
+  "versionName": "1.5.24",
+  "changelog": "修复菜单栏点 Grok 段仍打开反重力页，并去掉主面板左下角的更新时间",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.24-70/GrokGlass-1.5.24-70.dmg",
+  "sha256": "04cdaa4e2aeb28339f59315cf08ff7674ca84b135ef99429243e306ca8757222",
+  "commit": "a6d5844",
+  "published_at": "2026-12-01T19:55:56+00:00",
+  "version": "1.5.24",
+  "build": 70,
+  "notes": "修复菜单栏点 Grok 段仍打开反重力页，并去掉主面板左下角的更新时间",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.24-70.dmg"
 }
