@@ -1,13 +1,13 @@
 {
-  "versionCode": 58,
-  "versionName": "1.5.14",
-  "changelog": "菜单栏可同时显示多家服务，按上下两行展示 5 hour 和 weekly",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.14-58/GrokGlass-1.5.14-58.dmg",
-  "sha256": "af50145a9c5156f21a5730846d31bacb99126d7c177688a951de9ec5e70aa771",
-  "commit": "6500def",
-  "published_at": "2026-12-01T10:38:33+00:00",
-  "version": "1.5.14",
-  "build": 58,
-  "notes": "菜单栏可同时显示多家服务，按上下两行展示 5 hour 和 weekly",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.14-58.dmg"
+  "versionCode": 59,
+  "versionName": "1.5.15",
+  "changelog": "菜单栏标签改用和数字相同的主色，数字改为更小的 semibold",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.15-59/GrokGlass-1.5.15-59.dmg",
+  "sha256": "07ba332272834aaa13c00a5d4d18e68690d53f384acc5e14b33ecd08b478851e",
+  "commit": "deabb9b",
+  "published_at": "2026-12-01T12:47:05+00:00",
+  "version": "1.5.15",
+  "build": 59,
+  "notes": "菜单栏标签改用和数字相同的主色，数字改为更小的 semibold",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.15-59.dmg"
 }
