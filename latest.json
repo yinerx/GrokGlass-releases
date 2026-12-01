@@ -1,13 +1,13 @@
 {
-  "versionCode": 56,
-  "versionName": "1.5.12",
-  "changelog": "修复趋势图单元测试未标记 throws 的编译错误",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.12-56/GrokGlass-1.5.12-56.dmg",
-  "sha256": "f0d76fdab37892f2f901ed2d0d5811bd3ed06df8c6ea8a0e237f7c8a21d965b4",
-  "commit": "aa817e6",
-  "published_at": "2026-12-01T08:19:50+00:00",
-  "version": "1.5.12",
-  "build": 56,
-  "notes": "修复趋势图单元测试未标记 throws 的编译错误",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.12-56.dmg"
+  "versionCode": 57,
+  "versionName": "1.5.13",
+  "changelog": "撤回 Antigravity 用量趋势图",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.13-57/GrokGlass-1.5.13-57.dmg",
+  "sha256": "fa45288c9028e7d5667c69186d1bf8331916d11bcfc3be1cb0214c25c9493ff6",
+  "commit": "c6044be",
+  "published_at": "2026-12-01T08:59:37+00:00",
+  "version": "1.5.13",
+  "build": 57,
+  "notes": "撤回 Antigravity 用量趋势图",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.13-57.dmg"
 }
