@@ -1,13 +1,13 @@
 {
-  "versionCode": 51,
-  "versionName": "1.5.8",
-  "changelog": "设置页增加不透明度滑杆，并发布 1.5.8",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.8-51/GrokGlass-1.5.8-51.dmg",
-  "sha256": "e3bc5c8077b18b72cee7adc0dfda5d71797df63c7e653c5b82067078ed8b8452",
-  "commit": "5c48fc1",
-  "published_at": "2026-12-01T06:01:13+00:00",
-  "version": "1.5.8",
-  "build": 51,
-  "notes": "设置页增加不透明度滑杆，并发布 1.5.8",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.8-51.dmg"
+  "versionCode": 52,
+  "versionName": "1.5.9",
+  "changelog": "去掉不透明度脚注和滑杆刻度，并发布 1.5.9",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.9-52/GrokGlass-1.5.9-52.dmg",
+  "sha256": "bffe6e64ac346249b4af97e0e8855ffe447c9772af8bae269c105730f99718bd",
+  "commit": "ae9cec0",
+  "published_at": "2026-12-01T06:07:28+00:00",
+  "version": "1.5.9",
+  "build": 52,
+  "notes": "去掉不透明度脚注和滑杆刻度，并发布 1.5.9",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.9-52.dmg"
 }
