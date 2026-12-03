@@ -1,13 +1,13 @@
 {
-  "versionCode": 70,
-  "versionName": "1.5.24",
-  "changelog": "修复菜单栏点 Grok 段仍打开反重力页，并去掉主面板左下角的更新时间",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.24-70/GrokGlass-1.5.24-70.dmg",
-  "sha256": "04cdaa4e2aeb28339f59315cf08ff7674ca84b135ef99429243e306ca8757222",
-  "commit": "a6d5844",
-  "published_at": "2026-12-01T19:55:56+00:00",
-  "version": "1.5.24",
-  "build": 70,
-  "notes": "修复菜单栏点 Grok 段仍打开反重力页，并去掉主面板左下角的更新时间",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.24-70.dmg"
+  "versionCode": 71,
+  "versionName": "1.5.25",
+  "changelog": "发布 1.5.25：Grok 用量显示一位小数，华夫格最后一格按小数比例填一部分",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.25-71/GrokGlass-1.5.25-71.dmg",
+  "sha256": "d69e9990d21d565ed767f450eddce441bfedf7b52b46aeef9dabd86bf91ed8e3",
+  "commit": "cba7530",
+  "published_at": "2026-12-03T10:18:03+00:00",
+  "version": "1.5.25",
+  "build": 71,
+  "notes": "发布 1.5.25：Grok 用量显示一位小数，华夫格最后一格按小数比例填一部分",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.25-71.dmg"
 }
