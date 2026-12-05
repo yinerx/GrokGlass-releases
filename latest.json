@@ -1,13 +1,13 @@
 {
-  "versionCode": 72,
-  "versionName": "1.5.25",
-  "changelog": "菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.25-72/GrokGlass-1.5.25-72.dmg",
-  "sha256": "09dc30bccec17fb1ef1e7d44af5c08b5ca358cccf1fc0b6b445c6933713682d5",
-  "commit": "1cc42ba",
-  "published_at": "2026-12-05T04:20:43+00:00",
-  "version": "1.5.25",
-  "build": 72,
-  "notes": "菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.25-72.dmg"
+  "versionCode": 73,
+  "versionName": "1.5.26",
+  "changelog": "发布 1.5.26：菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.26-73/GrokGlass-1.5.26-73.dmg",
+  "sha256": "15fd42436c17177a09cc8074791fce8aa4759d4f103363ef582cb676f9530a8f",
+  "commit": "d5fcdab",
+  "published_at": "2026-12-05T04:23:52+00:00",
+  "version": "1.5.26",
+  "build": 73,
+  "notes": "发布 1.5.26：菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.26-73.dmg"
 }
