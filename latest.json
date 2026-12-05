@@ -1,13 +1,13 @@
 {
-  "versionCode": 74,
-  "versionName": "1.5.27",
-  "changelog": "发布 1.5.27：菜单栏电池内的色块宽度翻倍，外框不变",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.27-74/GrokGlass-1.5.27-74.dmg",
-  "sha256": "1da734783af6aedc62b5d056a654de16132844eb9c8ac4bfeb2da625c35ebc76",
-  "commit": "af2bd6c",
-  "published_at": "2026-12-05T06:53:02+00:00",
-  "version": "1.5.27",
-  "build": 74,
-  "notes": "发布 1.5.27：菜单栏电池内的色块宽度翻倍，外框不变",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.27-74.dmg"
+  "versionCode": 76,
+  "versionName": "1.5.28",
+  "changelog": "发布 1.5.28：菜单栏电池色块改成从底部往上涨，底部不再留间距",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.28-76/GrokGlass-1.5.28-76.dmg",
+  "sha256": "5cb3178c567a5c1e73bb51ba69ed90b597fbc55792626a4c22e9edfd32b868db",
+  "commit": "06689ff",
+  "published_at": "2026-12-05T07:04:38+00:00",
+  "version": "1.5.28",
+  "build": 76,
+  "notes": "发布 1.5.28：菜单栏电池色块改成从底部往上涨，底部不再留间距",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.28-76.dmg"
 }
