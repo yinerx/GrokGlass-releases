@@ -1,13 +1,13 @@
 {
-  "versionCode": 77,
-  "versionName": "1.5.29",
-  "changelog": "发布 1.5.29：菜单栏电池色块再加宽 1pt，从 4 pt 到 5 pt",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.29-77/GrokGlass-1.5.29-77.dmg",
-  "sha256": "04ba73b5ee1f1ed5316d91112347ff68d29af9ebb93d6088c352e789b7c6f6ac",
-  "commit": "bc86d76",
-  "published_at": "2026-12-05T07:13:38+00:00",
-  "version": "1.5.29",
-  "build": 77,
-  "notes": "发布 1.5.29：菜单栏电池色块再加宽 1pt，从 4 pt 到 5 pt",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.29-77.dmg"
+  "versionCode": 79,
+  "versionName": "1.5.30",
+  "changelog": "发布 1.5.30：菜单栏电池外框加宽到 9.5 pt，色块两侧和描边之间留 1 pt",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.30-79/GrokGlass-1.5.30-79.dmg",
+  "sha256": "dc32b149d13cd7c78eef88a1623e3476bd8f8f94d71488f2ed58294276a0b328",
+  "commit": "11d4eea",
+  "published_at": "2026-12-05T07:25:10+00:00",
+  "version": "1.5.30",
+  "build": 79,
+  "notes": "发布 1.5.30：菜单栏电池外框加宽到 9.5 pt，色块两侧和描边之间留 1 pt",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.30-79.dmg"
 }
