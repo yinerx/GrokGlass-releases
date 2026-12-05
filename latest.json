@@ -1,13 +1,13 @@
 {
-  "versionCode": 73,
-  "versionName": "1.5.26",
-  "changelog": "发布 1.5.26：菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.26-73/GrokGlass-1.5.26-73.dmg",
-  "sha256": "15fd42436c17177a09cc8074791fce8aa4759d4f103363ef582cb676f9530a8f",
-  "commit": "d5fcdab",
-  "published_at": "2026-12-05T04:23:52+00:00",
-  "version": "1.5.26",
-  "build": 73,
-  "notes": "发布 1.5.26：菜单栏新增「电池」样式，可选显示剩得最少、5 hour 或 weekly",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.26-73.dmg"
+  "versionCode": 74,
+  "versionName": "1.5.27",
+  "changelog": "发布 1.5.27：菜单栏电池内的色块宽度翻倍，外框不变",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.27-74/GrokGlass-1.5.27-74.dmg",
+  "sha256": "1da734783af6aedc62b5d056a654de16132844eb9c8ac4bfeb2da625c35ebc76",
+  "commit": "af2bd6c",
+  "published_at": "2026-12-05T06:53:02+00:00",
+  "version": "1.5.27",
+  "build": 74,
+  "notes": "发布 1.5.27：菜单栏电池内的色块宽度翻倍，外框不变",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.27-74.dmg"
 }
