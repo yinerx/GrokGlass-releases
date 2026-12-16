@@ -1,13 +1,13 @@
 {
-  "versionCode": 81,
-  "versionName": "1.5.31",
-  "changelog": "发布 1.5.31：菜单栏电池色块上下也离描边内沿 1 pt",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.31-81/GrokGlass-1.5.31-81.dmg",
-  "sha256": "86d24b10e2733eb6f57565d0ee6a2815f659aa337eef31c90aff420a50406e43",
-  "commit": "a7d63db",
-  "published_at": "2026-12-05T07:39:28+00:00",
-  "version": "1.5.31",
-  "build": 81,
-  "notes": "发布 1.5.31：菜单栏电池色块上下也离描边内沿 1 pt",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.31-81.dmg"
+  "versionCode": 82,
+  "versionName": "1.5.32",
+  "changelog": "发布 1.5.32：支持在设置中完全隐藏 Grok，并修复菜单栏分隔竖线",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.32-82/GrokGlass-1.5.32-82.dmg",
+  "sha256": "78d849675827ca0ed0a954837a494db80884f9f86c7c6b75346ed6bc67ca9149",
+  "commit": "e4e03ea",
+  "published_at": "2026-12-16T17:03:37+00:00",
+  "version": "1.5.32",
+  "build": 82,
+  "notes": "发布 1.5.32：支持在设置中完全隐藏 Grok，并修复菜单栏分隔竖线",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.32-82.dmg"
 }
