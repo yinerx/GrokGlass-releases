@@ -1,13 +1,13 @@
 {
-  "versionCode": 82,
-  "versionName": "1.5.32",
-  "changelog": "发布 1.5.32：支持在设置中完全隐藏 Grok，并修复菜单栏分隔竖线",
-  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.32-82/GrokGlass-1.5.32-82.dmg",
-  "sha256": "78d849675827ca0ed0a954837a494db80884f9f86c7c6b75346ed6bc67ca9149",
-  "commit": "e4e03ea",
-  "published_at": "2026-12-16T17:03:37+00:00",
-  "version": "1.5.32",
-  "build": 82,
-  "notes": "发布 1.5.32：支持在设置中完全隐藏 Grok，并修复菜单栏分隔竖线",
-  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.32-82.dmg"
+  "versionCode": 83,
+  "versionName": "1.5.33",
+  "changelog": "发布 1.5.33：将状态栏与设置中的 Antigravity 调整到 Gemini 之前",
+  "downloadUrl": "https://github.com/yinerx/GrokGlass-releases/releases/download/v1.5.33-83/GrokGlass-1.5.33-83.dmg",
+  "sha256": "2b56ba85c6329eee7aad62a777ffd41ec52908e5a07df6daefec52fd980f2973",
+  "commit": "0cba951",
+  "published_at": "2026-12-16T17:43:14+00:00",
+  "version": "1.5.33",
+  "build": 83,
+  "notes": "发布 1.5.33：将状态栏与设置中的 Antigravity 调整到 Gemini 之前",
+  "url": "https://raw.githubusercontent.com/yinerx/GrokGlass-releases/main/builds/GrokGlass-1.5.33-83.dmg"
 }
